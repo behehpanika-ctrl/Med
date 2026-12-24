@@ -1,0 +1,383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>med-grech-01</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд, 1 кг</Title>
+    <Description>Натуральный гречишный мёд с алтайских пасек.
+
+Густой, тёмный, с красно-коричневым отливом и ярким вкусом.
+
+Цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Скидка 5% пенсионерам и участникам СВО.
+Дегустация: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите в чат, отвечу быстро. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_01.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-02</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд гречишный натуральный</Title>
+    <Description>Любите мёд с характером? Гречишный как раз такой.
+
+Вкус глубокий, насыщенный, аромат напоминает цветущее поле.
+
+Дегустация и самовывоз: Кирова, 19, 6 этаж, пом. 605.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Пенсионерам и участникам СВО минус 5%.
+
+Пишите, подскажу по наличию. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_02.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-03</Id>
+    <Category>Мёд</Category>
+    <Title>Тёмный гречишный мёд</Title>
+    <Description>Для тех, кто выбирает тёмные сорта.
+
+В них больше антиоксидантов и микроэлементов, чем в светлых. Гречишный густой и ароматный.
+
+Фасовка и цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Адрес в Челябинске: Кирова, 19, 6 этаж, пом. 605.
+Есть скидка 5% для пенсионеров и участников СВО.
+
+Приезжайте попробовать перед покупкой. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_03.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-04</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд с Алтая</Title>
+    <Description>Алтайский гречишный мёд в Челябинске.
+
+Красивый янтарно-коричневый цвет, плотная текстура, яркое послевкусие.
+
+Участникам СВО и пенсионерам скидка 5%.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Попробовать можно тут: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите, посчитаю доставку. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_04.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-05</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд к чаю, гречишный</Title>
+    <Description>Отличная компания к горячему чаю зимними вечерами.
+
+Насыщенный вкус с лёгкой терпкостью, густой аромат гречихи.
+
+Цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Скидка 5% пенсионерам и участникам СВО.
+Дегустация: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите, сколько вам отложить. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_05.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-06</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд на подарок</Title>
+    <Description>Ищете съедобный подарок к Новому году?
+
+Банка тёмного душистого гречишного мёда порадует и родных, и коллег.
+
+Дегустация и самовывоз: Кирова, 19, 6 этаж, пом. 605.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Пенсионерам и участникам СВО минус 5%.
+
+Пишите заранее, отложу нужный объём. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_06.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-07</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд гречиха, Челябинск</Title>
+    <Description>Гречишный мёд можно забрать в Челябинске.
+
+Сначала дегустация, потом решение: вкус яркий, цвет тёмный, консистенция густая.
+
+Фасовка и цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Адрес в Челябинске: Кирова, 19, 6 этаж, пом. 605.
+Есть скидка 5% для пенсионеров и участников СВО.
+
+Жду вас на Кирова, 19. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_07.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-08</Id>
+    <Category>Мёд</Category>
+    <Title>Душистый гречишный мёд</Title>
+    <Description>Открываете банку и сразу чувствуете аромат цветущей гречихи.
+
+Мёд густой, с благородным тёмным оттенком.
+
+Участникам СВО и пенсионерам скидка 5%.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Попробовать можно тут: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите в сообщениях. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_08.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-09</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд от пасечников</Title>
+    <Description>Мёд от пчеловодов, участников академии пчеловодов и травников.
+
+Гречишный отличается насыщенным вкусом и тёмным цветом.
+
+Цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Скидка 5% пенсионерам и участникам СВО.
+Дегустация: Кирова, 19, 6 этаж, пом. 605.
+
+Задавайте вопросы в чате. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_09.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-10</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд с медалями, гречишный</Title>
+    <Description>Мёд нашей ярмарки отмечен медалями на конкурсах.
+
+Гречишный сорт: яркий, густой, с выраженным ароматом.
+
+Дегустация и самовывоз: Кирова, 19, 6 этаж, пом. 605.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Пенсионерам и участникам СВО минус 5%.
+
+Приходите на дегустацию. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_10.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-11</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд на развес</Title>
+    <Description>Берите столько, сколько нужно: от 500 г.
+
+Тёмный натуральный мёд с глубоким вкусом.
+
+Фасовка и цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Адрес в Челябинске: Кирова, 19, 6 этаж, пом. 605.
+Есть скидка 5% для пенсионеров и участников СВО.
+
+Напишите нужный вес. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_11.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-12</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд для семьи, гречишный</Title>
+    <Description>Запас мёда для всей семьи на зиму.
+
+Гречишный, плотный и ароматный, хорош с кашей, творогом и блинами.
+
+Участникам СВО и пенсионерам скидка 5%.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Попробовать можно тут: Кирова, 19, 6 этаж, пом. 605.
+
+Пишите, договоримся о встрече. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_12.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-13</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд к выпечке</Title>
+    <Description>Для медовика, пряников и домашней выпечки.
+
+Тёмный гречишный даёт тесту яркий медовый вкус и красивый цвет.
+
+Цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Скидка 5% пенсионерам и участникам СВО.
+Дегустация: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите, подскажу наличие. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_13.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-14</Id>
+    <Category>Мёд</Category>
+    <Title>Насыщенный гречишный мёд</Title>
+    <Description>Если светлый мёд кажется слишком мягким, попробуйте гречишный.
+
+Он ярче, гуще и темнее, с запоминающимся послевкусием.
+
+Дегустация и самовывоз: Кирова, 19, 6 этаж, пом. 605.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Пенсионерам и участникам СВО минус 5%.
+
+Отвечаю в чате. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_14.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-15</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд, дегустация</Title>
+    <Description>Не покупайте вслепую, попробуйте на ярмарке.
+
+Гречишный мёд с красноватым отливом и ароматом летнего поля.
+
+Фасовка и цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Адрес в Челябинске: Кирова, 19, 6 этаж, пом. 605.
+Есть скидка 5% для пенсионеров и участников СВО.
+
+Заходите: Кирова, 19. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_15.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-16</Id>
+    <Category>Мёд</Category>
+    <Title>Алтайский мёд из гречихи</Title>
+    <Description>Из цветков гречихи получается один из самых узнаваемых сортов.
+
+Тёмный цвет, густота и яркий вкус, его легко отличить.
+
+Участникам СВО и пенсионерам скидка 5%.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Попробовать можно тут: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите мне. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_16.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-17</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд гречишный с доставкой</Title>
+    <Description>Гречишный мёд с самовывозом или доставкой.
+
+Густой натуральный мёд насыщенного тёмного цвета.
+
+Цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Скидка 5% пенсионерам и участникам СВО.
+Дегустация: Кирова, 19, 6 этаж, пом. 605.
+
+Напишите район, посчитаю доставку. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_17.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-18</Id>
+    <Category>Мёд</Category>
+    <Title>Гречишный мёд 700 ₽ за кг</Title>
+    <Description>Натуральный гречишный мёд, ароматный и плотный.
+
+Простая цена: 700 ₽ за килограмм.
+
+Дегустация и самовывоз: Кирова, 19, 6 этаж, пом. 605.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Пенсионерам и участникам СВО минус 5%.
+
+Пишите в чат. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_18.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-19</Id>
+    <Category>Мёд</Category>
+    <Title>Мёд на зиму, гречишный</Title>
+    <Description>Зима в разгаре, самое время пополнить запасы.
+
+Гречишный мёд с глубоким вкусом и тёплым цветочным ароматом.
+
+Фасовка и цены: 500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Адрес в Челябинске: Кирова, 19, 6 этаж, пом. 605.
+Есть скидка 5% для пенсионеров и участников СВО.
+
+Напишите, отложу для вас. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_19.jpg" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>med-grech-20</Id>
+    <Category>Мёд</Category>
+    <Title>Настоящий гречишный мёд</Title>
+    <Description>Для ценителей натурального мёда.
+
+Насыщенный вкус, красно-коричневый цвет, аромат гречишного поля.
+
+Участникам СВО и пенсионерам скидка 5%.
+500 г — 350 ₽, 1 кг — 700 ₽, 2 кг — 1400 ₽, 3 кг — 2100 ₽.
+Попробовать можно тут: Кирова, 19, 6 этаж, пом. 605.
+
+Свяжитесь со мной в чате. Марат.</Description>
+    <Price>700</Price>
+    <Address>Челябинск, ул. Кирова, 19</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/behehpanika-ctrl/Med/main/foto_20.jpg" />
+    </Images>
+  </Ad>
+</Ads>
